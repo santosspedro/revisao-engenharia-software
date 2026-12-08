@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a8a"><title>Revisa ES</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><p class="eyebrow">ENGENHARIA DE SOFTWARE</p><h1>Revisa ES</h1><p class="sub">Flashcards do seu resumo, com revisão guiada pelos seus erros.</p></header>
+    <section class="stats" aria-label="Seu progresso"><div><b id="done">0</b><span>respondidos</span></div><div><b id="rate">—</b><span>acerto</span></div><div><b id="review">0</b><span>para revisar</span></div></section>
+    <nav id="topics" class="topics" aria-label="Filtrar por tema"></nav>
+    <div class="toolbar"><button id="shuffle" class="plain">↻ Embaralhar</button><label><input id="onlyReview" type="checkbox"> Só revisar erros</label></div>
+    <section class="card-wrap">
+      <p id="position" class="position"></p>
+      <button id="card" class="card" aria-label="Virar cartão"><span class="hint">toque para virar</span><span id="face" class="face"></span></button>
+      <div id="answerActions" class="answer-actions" hidden><button id="wrong" class="wrong">Errei</button><button id="right" class="right">Acertei</button></div>
+      <div class="next-row"><button id="previous" class="plain">← Anterior</button><button id="next" class="plain">Próximo →</button></div>
+    </section>
+    <section class="utilities"><h2>Progresso</h2><p>Os resultados ficam salvos somente neste navegador.</p><div><button id="export" class="plain">Exportar progresso</button><label class="file">Importar progresso<input id="import" type="file" accept="application/json"></label><button id="reset" class="danger">Zerar dados</button></div></section>
+  </main><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</body></html>
